@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site moderno com design minimalista">
+    <title>Site Moderno</title>
+     <!-- CSS -->
+    <link rel="stylesheet" href="../css/components/reset.css">
+    <link rel="stylesheet" href="../css/components/main.css">
+    <link rel="stylesheet" href="../css/components/responsive.css">
+    <!-- Plus Jakarta Sans- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navegação -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="index.html" class="logo">
+                    <img src="#" class="logo__image">
+                </a>
+            </div>
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link active">Início</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">Sobre</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#services" class="nav__link">Serviços</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contato</a>
+                </li>
+            </ul>
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Feito para manter seu foco:<br>
+                    <span class="hero__title--highlight">Hocus Focus</span>
+                </h1>
+                <p class="hero__description">
+                    Hocus Focus é um app para celular, feito para ajudar pessoas, com prioridade as com TDAH 
+                    ou dificuldades gerais de atenção, a melhorarem seu foco e ajudá-las a distribuir melhor 
+                    seu tempo. Tudo isso de forma rápida, simples e gamificada! ✨🦜🧠🤯
+                </p>
+                <div class="hero__buttons">
+                    <a href="#contact" class="btn btn--secondary">Fale Conosco</a>
+                    <a href="#about" class="btn btn--secondary">Saiba Mais</a>
+                </div>
+            </div>
+            <div class="hero__image">
+                <div class="hero__placeholder">
+                    <a href="index.html" class="hero__placeholder">
+                    <img src="../images/logos/parrots-8735074_1280.jpg"  class="hero--placeholder">
+                </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about__container container">
+            <div class="about__content">
+                <h2 class="section__title">Sobre Nós</h2>
+                <p class="about__description">
+                    Somos uma equipe apaixonada por criar experiências digitais memoráveis. 
+                    Nossa abordagem combina design minimalista com tecnologia de ponta para 
+                    entregar resultados excepcionais.
+                </p>
+                <div class="about__stats">
+                    <div class="stat">
+                        <h3 class="stat__number" data-target="150">0</h3>
+                        <p class="stat__label">Projetos Concluídos</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="stat__number" data-target="50">0</h3>
+                        <p class="stat__label">Clientes Satisfeitos</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="stat__number" data-target="3">0</h3>
+                        <p class="stat__label">Anos de Experiência</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="services__container container">
+            <h2 class="section__title">Funcionalidades do App</h2>
+            <div class="services__grid">
+                <div class="service__card">
+                    <div class="service__icon">📋</div>
+                    <h3 class="service__title">Painéis de Organização</h3>
+                    <p class="service__description">
+                        Agrupamento de atividades, tarefas e informações anteriormente registradas, por tópicos.
+                        Facilita a visualização e priorização das atividades.
+                    </p>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">📅</div>
+                    <h3 class="service__title">Agenda</h3>
+                    <p class="service__description">
+                        Registro e agendamento rápido de atividades, tarefas e informações.
+                        Notificações e despertador gamificado para manter o foco.
+                    </p>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">⏰</div>
+                    <h3 class="service__title">Cronômetro de Estudos</h3>
+                    <p class="service__description">
+                        Medição do tempo dedicado a cada matéria.
+                        Registro de notas para identificar onde o aluno precisa de mais atenção.
+                    </p>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">🏆</div>
+                    <h3 class="service__title">Gamificação</h3>
+                    <p class="service__description">
+                        Percentual de foco diário e total.
+                        Feedback visual para incentivar o engajamento.
+                        Conquistas e recompensas simbólicas para motivação extra.
+                    </p>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">📱</div>
+                    <h3 class="service__title">Recursos Extras</h3>
+                    <p class="service__description">
+                        Pesquisa rápida de tópicos ou atividades já cadastradas.
+                        Integração simples com notas e lembretes do celular.
+                        Interface limpa, intuitiva e adaptada para TDAH.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="contact__container container">
+            <h2 class="section__title">Entre em Contato</h2>
+            <form class="contact__form" id="contact-form">
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Seu Nome" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" class="form__input" placeholder="Seu Email" required>
+                </div>
+                <div class="form__group">
+                    <textarea class="form__textarea" placeholder="Sua Mensagem" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary form__button">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <p>&copy; 2025 Hocus Focus. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
